@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atoms — Delivery-first kitchens</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=EB+Garamond:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="navbar__logo">Atoms</div>
+      <div class="navbar__nav">
+        <a href="#technology">Technology</a>
+        <a href="#partners">Partners</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__wrap">
+        <!-- 3D Vortex Graphic -->
+        <div class="hero__graphic">
+          <div class="vortex-container">
+            <div class="atom-ring atom-ring--1">
+              <div class="atom-particle atom-particle--1"></div>
+            </div>
+            <div class="atom-ring atom-ring--2">
+              <div class="atom-particle atom-particle--2"></div>
+            </div>
+            <div class="atom-ring atom-ring--3">
+              <div class="atom-particle atom-particle--3"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="hero__tagline">Delivery-first kitchens</p>
+        <h1 class="hero__title">
+          Built for modern restaurants reducing costs, simplifying operations,
+          and helping brands reach more customers.
+        </h1>
+        <p class="hero__subtitle">
+          Robotics for better food. Automated kitchen systems that deliver
+          consistent, affordable meals at scale.
+        </p>
+      </div>
+    </section>
+
+    <!-- Verticals -->
+    <section class="verticals">
+      <div class="verticals__header">
+        <span class="verticals__label">Our Solutions</span>
+      </div>
+
+      <div class="verticals__grid">
+        <article class="vertical-card">
+          <div class="vertical-card__image">
+            <!-- Placeholder for robotics image -->
+          </div>
+          <h3 class="vertical-card__title">Robotics</h3>
+          <p class="vertical-card__desc">
+            Automated kitchen systems that deliver consistent, affordable meals
+            at scale.
+          </p>
+        </article>
+
+        <article class="vertical-card">
+          <div class="vertical-card__image">
+            <!-- Placeholder for OS image -->
+          </div>
+          <h3 class="vertical-card__title">Operating System</h3>
+          <p class="vertical-card__desc">
+            The operating system for restaurants, bringing orders, delivery
+            apps, and kitchen operations into one simple platform.
+          </p>
+        </article>
+
+        <article class="vertical-card">
+          <div class="vertical-card__image">
+            <!-- Placeholder for office lunch image -->
+          </div>
+          <h3 class="vertical-card__title">Office Lunch</h3>
+          <p class="vertical-card__desc">
+            Meals from top restaurants delivered to teams with no fees, no tips,
+            no hassle.
+          </p>
+        </article>
+
+        <article class="vertical-card">
+          <div class="vertical-card__image">
+            <!-- Placeholder for infrastructure image -->
+          </div>
+          <h3 class="vertical-card__title">Infrastructure</h3>
+          <p class="vertical-card__desc">
+            Real estate, facilities, and production environments built for
+            modern food brands.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__copy">© 2024 Atoms</div>
+      <nav class="footer__nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </nav>
+    </footer>
+
+    <script>
+      // Navbar scroll effect
+      const navbar = document.querySelector(".navbar");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>
